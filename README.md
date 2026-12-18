@@ -1,0 +1,1 @@
+This repository includes my Replication Package for Applied Statistics for Social Scientists (STA145) at The College of New Jersey (TCNJ). The repository includes the essential materials needed to replicate my final project, including the R script and dataset used in my analysis.
